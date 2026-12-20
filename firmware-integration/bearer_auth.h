@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: LicenseRef-MIT-No-Claude-NonCommercial
 #pragma once
 #include <cstddef>
 #include <cstring>

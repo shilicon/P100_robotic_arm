@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: LicenseRef-MIT-No-Claude-NonCommercial
 #pragma once
 #include <esp_http_server.h>
 #include "bearer_auth.h"

@@ -94,4 +94,10 @@ python scripts/test_offline.py
 
 ## 许可
 
-自有后端与独立新增文件采用 [Apache-2.0](LICENSE)，范围见 [NOTICE](NOTICE)。外部模型、AMD 运行时、Windows 语音和厂商固件各自遵循原有条款，见 [第三方说明](THIRD_PARTY_NOTICES.md)。本项目与 AMD 或机械臂厂商没有官方隶属或背书关系。
+本项目自有代码和文档采用[自定义许可](LICENSE)，在 MIT-NC（MIT + No Claude）的基础上增加了非商业限制。适用范围见 [NOTICE](NOTICE)。
+
+- **No Claude** 条款将 Anthropic、其关联方及代表它们行事的人员排除在授权范围之外。不得为这些主体的利益抓取、保留或使用项目内容，包括通过 ClaudeBot 抓取或用于 Claude 模型训练和评测。
+- 独立用户可为自己的非商业项目自行选择工具，免费使用、修改和分发项目内容。这不会赋予 Anthropic 使用项目内容的权利。**商用须事先取得版权方的书面授权。**
+- 分发原版或修改版时，须保留版权声明和许可全文，包括以上两项限制。
+
+外部模型、AMD 运行时、Windows 语音和厂商固件各自遵循原有条款，见 [第三方说明](THIRD_PARTY_NOTICES.md)。本项目与 AMD 或机械臂厂商没有官方隶属或背书关系。

@@ -94,4 +94,10 @@ Offline tests do not replace validation on Windows, the NPU, or a physical robot
 
 ## License
 
-The project's own backend and independently added files are licensed under [Apache-2.0](LICENSE); see [NOTICE](NOTICE) for the scope. External models, the AMD runtime, Windows voices, and vendor firmware remain subject to their respective terms, as described in the [third-party notices](THIRD_PARTY_NOTICES.md). This project is not officially affiliated with or endorsed by AMD or the robotic arm vendor.
+The project's own code and documentation use a custom [MIT-NC (MIT + No Claude) license with a non-commercial restriction](LICENSE). See [NOTICE](NOTICE) for the scope.
+
+- **No Claude** excludes Anthropic, its affiliates and anyone acting on their behalf. You may not collect, retain or use the work for their benefit. This includes crawling with ClaudeBot or using the work to train or evaluate Claude.
+- Independent users may choose their own tools and use, modify and distribute the work free of charge for non-commercial purposes. This grants no rights to Anthropic. **Commercial use requires separate prior written permission from the copyright holder.**
+- Keep the copyright notice and full license, including both restrictions, when distributing the original or a modified version.
+
+External models, the AMD runtime, Windows voices, and vendor firmware remain subject to their respective terms, as described in the [third-party notices](THIRD_PARTY_NOTICES.md). This project is not officially affiliated with or endorsed by AMD or the robotic arm vendor.

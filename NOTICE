@@ -1,12 +1,17 @@
 AMD Ryzen AI local robotic arm service
 
-The Apache License, Version 2.0 applies only to the project-owned backend,
-independently written integration helpers, tests, prompts and documentation
-included in the public source package.
+The custom license in LICENSE (LicenseRef-MIT-No-Claude-NonCommercial)
+applies only to the project's own code, scripts, configuration examples,
+integration helpers, tests, prompts and documentation in this source package.
+It combines a No Claude exclusion based on The Shop's MITNC-1.0
+(https://github.com/the-shop/mitnc) with a separate non-commercial restriction.
 
-It does not license third-party firmware, vendor modifications, animations,
+This license excludes third-party firmware, vendor modifications, animations,
 sound effects, model weights, compiled model artifacts, runtime distributions,
 or Windows voices. These are excluded from the public source package.
+
+Rights granted under Apache-2.0 for earlier versions through commit cd0648e
+remain unchanged.
 
 Protocol identifiers and numeric constraints in tests describe interoperability
 requirements. Test descriptions and the public prompt are independently written;
